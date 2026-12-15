@@ -4,7 +4,7 @@ BestEDA helps semiconductor test engineers analyze STDF data on Windows. Convert
 
 ## Windows downloads
 
-The first public BestEDA package is in preparation. Portable Windows builds, checksums, and release notes will be available on the [BestEDA Releases page](https://github.com/yrwuang/BestEDA/releases).
+[Download BestEDA for Windows](https://github.com/yrwuang/BestEDA/releases/latest) and find the SHA-256 checksum, user guide, and release notes on the same page. Extract the entire portable ZIP before running BestEDA.
 
 Existing MySTDF packages remain available separately in [MySTDF Tools](https://github.com/yrwuang/MySTDF_Tools/releases).
 
